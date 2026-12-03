@@ -28,7 +28,7 @@ export const categories = [
     slug: 'arsitektur',
     description: 'Bangunan tradisional dan warisan arsitektur Jawa.',
     coverImage:
-      'https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=900&q=85',
+      '/images/articles/rumah-adat/rumah-joglo.jpg',
   },
   {
     id: 5,
@@ -43,7 +43,7 @@ export const categories = [
     slug: 'seni',
     description: 'Wayang, batik, tari, musik, dan kreator tradisi.',
     coverImage:
-      'https://images.unsplash.com/photo-1564399579883-451a5d44ec08?auto=format&fit=crop&w=900&q=85',
+      '/images/articles/seni/ukir-jepara.jpg',
   },
   {
     id: 7,

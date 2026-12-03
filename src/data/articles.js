@@ -112,9 +112,8 @@ export const articles = [
     tags: ['joglo', 'rumah adat', 'arsitektur'],
     author: 'Hana Lestari',
     publishedAt: '2026-11-12',
-    readingTime: 6,
-    featuredImage:
-      'https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=900&q=85',
+    readingTime: 2,
+    featuredImage: '/images/articles/rumah-adat/rumah-joglo.jpg',
   }),
   createArticle({
     id: 7,
@@ -128,7 +127,7 @@ export const articles = [
     publishedAt: '2026-11-09',
     readingTime: 7,
     featuredImage:
-      'https://images.unsplash.com/photo-1564399579883-451a5d44ec08?auto=format&fit=crop&w=900&q=85',
+      '/images/articles/seni/wayang-kulit.jpg',
   }),
   createArticle({
     id: 8,
@@ -182,7 +181,7 @@ export const articles = [
     publishedAt: '2026-10-27',
     readingTime: 7,
     featuredImage:
-      'https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=900&q=85',
+      '/images/articles/seni/ukir-jepara.jpg',
   }),
   createArticle({
     id: 12,
@@ -235,21 +234,20 @@ export const articles = [
     publishedAt: '2026-10-15',
     readingTime: 6,
     featuredImage:
-      'https://images.unsplash.com/photo-1564399579883-451a5d44ec08?auto=format&fit=crop&w=900&q=85',
+      '/images/articles/seni/batik-pekalongan.jpg',
   }),
   createArticle({
     id: 16,
-    slug: 'menara-kudus-arsitektur-campuran',
-    title: 'Menara Kudus: Bentuk yang Menyatu',
-    excerpt: 'Melihat keragaman bentuk bangunan dan sejarah kawasan Kudus.',
+    slug: 'arsitektur-rumah-tajuk',
+    title: 'Membaca Filosofi Rumah Tajuk Jawa',
+    excerpt: 'Makna struktur atap, tata ruang, dan simbol sakral pada bangunan tradisional Jawa.',
     category: 'Rumah Adat',
     region: 'Kabupaten Kudus',
-    tags: ['kudus', 'menara', 'arsitektur'],
+    tags: ['tajuk', 'rumah adat', 'arsitektur'],
     author: 'Hana Lestari',
     publishedAt: '2026-10-12',
-    readingTime: 6,
-    featuredImage:
-      'https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=900&q=85',
+    readingTime: 2,
+    featuredImage: '/images/articles/rumah-adat/rumah-tajuk.jpg',
   }),
   createArticle({
     id: 17,
@@ -263,7 +261,7 @@ export const articles = [
     publishedAt: '2026-10-09',
     readingTime: 7,
     featuredImage:
-      'https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=900&q=85',
+      '/images/articles/funfact/sangiran.jpg',
   }),
   createArticle({
     id: 18,
@@ -277,7 +275,7 @@ export const articles = [
     publishedAt: '2026-10-06',
     readingTime: 6,
     featuredImage:
-      'https://images.unsplash.com/photo-1548018560-c7196548e84d?auto=format&fit=crop&w=900&q=85',
+      '/images/articles/seni/gamelan-surakarta.jpg',
   }),
   createArticle({
     id: 19,
