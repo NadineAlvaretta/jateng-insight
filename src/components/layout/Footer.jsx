@@ -32,7 +32,7 @@ export default function Footer() {
           </div>
         </div>
         <div className="footer-bottom container">
-          <span>© 2026 JATENG INSIGHT. Seluruh hak cipta.</span>
+          <span>© 2026 Nadine Alvaretta Azarine.</span>
           <span>Discover the Stories, Culture, and Wonders of Central Java.</span>
         </div>
       </footer>
