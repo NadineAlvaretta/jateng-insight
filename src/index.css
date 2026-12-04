@@ -683,7 +683,7 @@ p {
   gap: 6px;
 }
 .page-hero {
-  background: var(--cream);
+  background: var(--ivory);
   border-bottom: 1px solid var(--border);
   padding: 48px 0;
 }
