@@ -59,6 +59,6 @@ export const categories = [
     slug: 'fakta-menarik',
     description: 'Cerita singkat dan informasi unik tentang Jawa Tengah.',
     coverImage:
-      'https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=85',
+      '/images/articles/funfact/jejak-geologi.jpg',
   },
 ];

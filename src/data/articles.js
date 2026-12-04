@@ -318,4 +318,18 @@ export const articles = [
     featuredImage: '/images/articles/wisata/lawang-sewu.jpg',
     featured: true,
   }),
+  createArticle({
+    id: 22,
+    slug: 'jejak-geologi-purba-kebumen',
+    title: 'Menelusuri Jejak Geologi Purba di Kebumen',
+    excerpt: 'Sejarah batuan tertua di Pulau Jawa, proses tektonik, dan warisan geopark Karangsambung.',
+    category: 'Fakta Menarik',
+    region: 'Kabupaten Kebumen',
+    tags: ['jejak', 'geologi-purba', 'kebumen'],
+    author: 'Hana Lestari',
+    publishedAt: '2026-10-04',
+    readingTime: 6,
+    featuredImage:
+      '/images/articles/funfact/jejak-geologi.jpg',
+  }),
 ];
