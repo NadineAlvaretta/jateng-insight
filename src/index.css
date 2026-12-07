@@ -145,7 +145,7 @@ p {
   top: 0;
   z-index: 50;
   height: 72px;
-  background: rgba(53, 34, 24, 0.96);
+  background: yellow;
   color: white;
   transition: 0.25s;
 }
