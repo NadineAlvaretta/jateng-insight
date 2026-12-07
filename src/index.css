@@ -59,9 +59,7 @@ button {
   width: min(1180px, calc(100% - 48px));
   margin-inline: auto;
 }
-.nadine-yellow {
-  background: yellow;
-}
+
 .section {
   padding: 72px 0;
 }

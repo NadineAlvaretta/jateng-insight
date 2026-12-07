@@ -50,7 +50,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="section container nadine-yellow">
+      <section className="section container">
         <div className="section-head">
           <div>
             <span className="eyebrow">Pilihan Redaksi</span>
