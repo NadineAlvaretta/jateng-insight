@@ -332,4 +332,18 @@ export const articles = [
     featuredImage:
       '/images/articles/funfact/jejak-geologi.jpg',
   }),
+  createArticle({
+    id: 23,
+    slug: 'ketoprak',
+    title: 'KETOPRAK | Seni Perjuangan Masyarakat Jawa Tengah',
+    excerpt: 'Mengenal seni pertunjukan ketoprak.',
+    category: 'Seni & Kesenian',
+    region: 'Kota Surakarta',
+    tags: ['seni', 'teater', 'surakarta'],
+    author: 'Annisa',
+    publishedAt: '2026-12-12',
+    readingTime: 2,
+    featuredImage:
+      '/images/articles/seni/ketoprak.jpg',
+  }),
 ];
