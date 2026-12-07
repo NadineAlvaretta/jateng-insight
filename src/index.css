@@ -115,7 +115,7 @@ p {
   font-weight: 700;
 }
 .btn-primary {
-  background:yellow;
+  background: var(--cocoa);
   color: white;
 }
 .btn-primary:hover {
