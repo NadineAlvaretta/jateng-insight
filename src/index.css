@@ -213,7 +213,7 @@ p {
   top: 0;
   width: min(390px, 88vw);
   height: 100dvh;
-  background: var(--deep);
+  background: yellow;
   color: white;
   padding: 20px;
 }
